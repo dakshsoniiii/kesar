@@ -1,0 +1,13 @@
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+
+# Environment & Editor Files
+.env
+.env.*
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
